@@ -34,6 +34,7 @@ function inlineScriptHashes(outputs) {
 function needsApi(config, pattern) {
   if (pattern === '/airports/*') return config.features?.airportBoards === true || config.features?.liveFlights === true;
   if (pattern === '/c/*') return config.features?.challengeBoards === true;
+  if (pattern === '/stats/*') return true; // the live stats page reads /v1/stats and /v1/stats/history in the browser
   return false;
 }
 

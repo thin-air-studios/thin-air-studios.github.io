@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live stats | Short Final</title>
+<meta name="description" content="Live world totals for Short Final: how many real-flight landings players have made across every airport, how many have played, and how it is growing — updated as people play.">
+<link rel="canonical" href="https://playshortfinal.com/stats/">
+
+<meta name="theme-color" content="#16323a">
+<meta property="og:site_name" content="Short Final">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="Live stats | Short Final">
+<meta property="og:description" content="Live world totals for Short Final: how many real-flight landings players have made across every airport, how many have played, and how it is growing — updated as people play.">
+<meta property="og:url" content="https://playshortfinal.com/stats/">
+<meta property="og:image" content="https://playshortfinal.com/assets/site/og/default.jpg">
+<meta property="og:image:alt" content="Short Final: real flights at any airport">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Live stats | Short Final">
+<meta name="twitter:description" content="Live world totals for Short Final: how many real-flight landings players have made across every airport, how many have played, and how it is growing — updated as people play.">
+<meta name="twitter:image" content="https://playshortfinal.com/assets/site/og/default.jpg">
+<meta name="google-site-verification" content="fa_wDliGAEtVoOlJgiXEZrP0-aSGaAUvkVQMjcCYRTU">
+<link rel="icon" href="/assets/site/img/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/site/img/apple-touch-icon.png">
+<link rel="preload" href="/assets/site/fonts/fredoka-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site/site.css">
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});gtag('js',new Date());gtag('config','G-SG0XGN2THX');</script>
+
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://playshortfinal.com/stats/","url":"https://playshortfinal.com/stats/","name":"Live stats","description":"Live world totals for Short Final: how many real-flight landings players have made across every airport, how many have played, and how it is growing — updated as people play.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"Short Final","url":"https://playshortfinal.com/"}}</script>
+</head>
+<body class="stats-page" data-ga="G-SG0XGN2THX">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="/"><img src="/assets/site/img/icon.svg" width="40" height="40" alt=""><span class="brand-word">Short Final</span></a>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav class="nav-links" aria-label="Main">
+        <a class="nav-cta" href="https://play.google.com/store/apps/details?id=com.thinaircapital.holdingpattern&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dstats%26utm_content%3Dheader" data-event="play_store_click" data-ev-page="stats" data-ev-position="menu">Get the game</a>
+        <a href="/airports/">Airports</a><a href="/guides/">Guides</a><a href="/events/">Events</a><a href="/press/">Press</a>
+      </nav>
+    </details>
+    <a class="btn btn--sm header-cta" href="https://play.google.com/store/apps/details?id=com.thinaircapital.holdingpattern&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dstats%26utm_content%3Dheader" data-event="play_store_click" data-ev-page="stats" data-ev-position="header">Get the game</a>
+  </div>
+</header>
+<main id="main">
+
+  <style>
+.stats-page .stats-h1 { font-size: clamp(1.9rem, 6vw, 3.3rem); line-height: 1.06; margin: 0 0 .45em; text-wrap: balance; }
+.stats-page .stats-hero-num { color: var(--gold); font-variant-numeric: tabular-nums; }
+.stats-page .stats-today { color: var(--hero-soft); margin: .2em 0 1.2em; }
+.stats-page .stats-today b { color: var(--hero-text); font-variant-numeric: tabular-nums; }
+.stats-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: clamp(12px, 2vw, 18px); }
+.stats-tile { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius-s); padding: clamp(14px, 2vw, 20px); min-width: 0; }
+.stats-tile .num { display: block; font-size: clamp(1.6rem, 4vw, 2.2rem); font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; color: var(--text); overflow-wrap: anywhere; }
+.stats-tile .lab { display: block; margin-top: 7px; font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; color: var(--text-soft); }
+.stats-tile .sub { display: block; margin-top: 3px; font-size: .82rem; color: var(--text-soft); }
+.stats-sub { color: var(--text-soft); margin: -.3em 0 1.2em; }
+.stats-grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: clamp(14px, 2vw, 20px); }
+.stats-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: clamp(16px, 2vw, 24px); min-width: 0; box-shadow: var(--shadow); }
+.stats-card h3 { margin: 0 0 .5em; font-size: 1.05rem; }
+.stats-chart { position: relative; width: 100%; min-height: 210px; color: var(--text-soft); font-size: .9rem; }
+.stats-chart--hero { min-height: 300px; }
+.stats-svg { display: block; width: 100%; height: auto; overflow: visible; }
+.stats-chart .mark-line { fill: none; stroke-width: 2.4; stroke-linejoin: round; stroke-linecap: round; }
+.stats-chart .mark-area { stroke: none; opacity: .13; }
+.stats-chart .grid line { stroke: var(--line); }
+.stats-chart .tick { fill: var(--text-soft); font-size: 11px; }
+.stats-chart .last { fill: var(--text); font-size: 12px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.stats-chart .hover { stroke: var(--text-soft); stroke-dasharray: 3 3; }
+.stats-tip { position: absolute; transform: translate(-50%, -122%); background: var(--surface); color: var(--text); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; font-size: .8rem; pointer-events: none; white-space: nowrap; box-shadow: var(--shadow); z-index: 3; font-variant-numeric: tabular-nums; }
+.stats-tip b { font-weight: 700; }
+.stats-tip span { display: block; color: var(--text-soft); }
+.stats-note { font-size: .92rem; }
+.stats-updated { color: var(--text-soft); }
+.stats-page.is-error .stats-chart { min-height: 0; }
+</style>
+  <section class="section section--hero stats-hero">
+    <div class="wrap">
+      <p class="eyebrow">Live · world totals</p>
+      <h1 class="stats-h1">Players have landed<br><span class="stats-hero-num" data-stat="landed">—</span> planes</h1>
+      <p class="lead">Real flights, real airports — flown by <b data-stat="players">—</b> people across <b data-stat="games">—</b> games. These are live world totals, counted as everyone plays.</p>
+      <p class="stats-today"><b data-stat="todayLanded">—</b> landed so far today, across <b data-stat="todayGames">—</b> games.</p>
+      <div class="btn-row">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.thinaircapital.holdingpattern&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dstats%26utm_content%3Dstats-cta" data-event="play_store_click" data-ev-page="stats" data-ev-position="stats-cta">Get the game</a>
+        <a class="btn btn--ghost" href="/demo/" data-event="demo_start">Play in your browser</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="stats-tiles">
+        <div class="stats-tile"><span class="num" data-stat="landed">—</span><span class="lab">Planes landed</span><span class="sub">All time</span></div>
+        <div class="stats-tile"><span class="num" data-stat="players">—</span><span class="lab">Players</span><span class="sub">Have played online</span></div>
+        <div class="stats-tile"><span class="num" data-stat="games">—</span><span class="lab">Games played</span><span class="sub">Finished games</span></div>
+        <div class="stats-tile"><span class="num" data-stat="perGame">—</span><span class="lab">Landings / game</span><span class="sub">Average</span></div>
+        <div class="stats-tile"><span class="num" data-stat="best">—</span><span class="lab">Best game</span><span class="sub"><span data-stat="bestWhere">—</span></span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--band">
+    <div class="wrap">
+      <h2>Planes landed over time</h2>
+      <p class="stats-sub">Every landing players have made, all time.</p>
+      <div class="stats-chart stats-chart--hero" id="stats-cum" role="img" aria-label="Cumulative planes landed over time">Loading…</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="stats-grid3">
+        <div class="stats-card">
+          <h3>Landings per day</h3>
+          <div class="stats-chart" id="stats-perday" role="img" aria-label="Planes landed per day">Loading…</div>
+        </div>
+        <div class="stats-card">
+          <h3>Active players per day</h3>
+          <div class="stats-chart" id="stats-active" role="img" aria-label="Active players per day">Loading…</div>
+        </div>
+        <div class="stats-card">
+          <h3>Players over time</h3>
+          <div class="stats-chart" id="stats-players" role="img" aria-label="Players over time">Loading…</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+      <p class="note stats-note">Live world totals from the game's own counters — the same numbers the app shows players. They count online games and carry no personal data. <span class="stats-updated" data-updated hidden></span></p>
+    </div>
+  </section>
+
+  <script type="module" src="/assets/site/stats/stats.mjs"></script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h2>Play</h2>
+        <ul>
+          <li><a href="https://play.google.com/store/apps/details?id=com.thinaircapital.holdingpattern&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3Dstats%26utm_content%3Dfooter" data-event="play_store_click" data-ev-page="stats" data-ev-position="footer">Get the game</a></li>
+          <li><a href="/demo/" data-event="demo_start">Play free in your browser</a></li>
+          <li><a href="https://www.youtube.com/watch?v=MQPF7geuSas">Watch the trailer</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="/airports/">Airports</a></li><li><a href="/guides/">Guides</a></li><li><a href="/events/">Events</a></li><li><a href="/press/">Press</a></li><li><a href="/classroom/">Teachers and clubs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>About</h2>
+        <ul>
+          
+          <li><a href="mailto:thinaircapital@gmail.com">Contact</a></li>
+          <li><a href="/privacy/">Privacy policy</a></li>
+          <li><a href="/terms/">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Languages</h2>
+        <nav class="lang-list" aria-label="Languages">
+          <a href="/" lang="en" data-event="language_change" data-ev-from="en" data-ev-to="en" aria-current="true">English</a><a href="/es/" lang="es-ES" data-event="language_change" data-ev-from="en" data-ev-to="es">Español (España)</a><a href="/es-419/" lang="es-419" data-event="language_change" data-ev-from="en" data-ev-to="es-419">Español (Latinoamérica)</a><a href="/pt-br/" lang="pt-BR" data-event="language_change" data-ev-from="en" data-ev-to="pt-br">Português (Brasil)</a><a href="/de/" lang="de-DE" data-event="language_change" data-ev-from="en" data-ev-to="de">Deutsch</a><a href="/fr/" lang="fr-FR" data-event="language_change" data-ev-from="en" data-ev-to="fr">Français</a><a href="/it/" lang="it-IT" data-event="language_change" data-ev-from="en" data-ev-to="it">Italiano</a><a href="/ja/" lang="ja-JP" data-event="language_change" data-ev-from="en" data-ev-to="ja">日本語</a><a href="/ko/" lang="ko-KR" data-event="language_change" data-ev-from="en" data-ev-to="ko">한국어</a><a href="/zh-tw/" lang="zh-TW" data-event="language_change" data-ev-from="en" data-ev-to="zh-tw">繁體中文（台灣）</a><a href="/tr/" lang="tr-TR" data-event="language_change" data-ev-from="en" data-ev-to="tr">Türkçe</a><a href="/id/" lang="id-ID" data-event="language_change" data-ev-from="en" data-ev-to="id">Bahasa Indonesia</a><a href="/pl/" lang="pl-PL" data-event="language_change" data-ev-from="en" data-ev-to="pl">Polski</a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>© 2026 Thin Air Studios LLC. All rights reserved. Short Final™ and the Short Final logo are trademarks of Thin Air Studios LLC. Thin Air Capital is a trade name of Thin Air Studios LLC.</p>
+      <p>Short Final is a game, not a flight-tracking or navigation tool. Live positions are approximate and simplified for play.</p>
+      <p>Game designed with love in Colorado, USA</p>
+    </div>
+  </div>
+</footer>
+<section class="consent" id="consent" aria-labelledby="consent-title" hidden>
+  <p id="consent-title"><strong>Analytics</strong></p>
+  <p>We measure visits with Google Analytics only if you say yes. Nothing is set on your phone until you accept. Your choice is remembered in this browser.</p>
+  <div class="btn-row">
+    <button class="btn btn--sm" type="button" data-consent="granted">Accept</button>
+    <button class="btn btn--sm btn--ghost" type="button" data-consent="denied">Decline</button>
+  </div>
+</section>
+<script src="/assets/site/site.js" defer></script>
+</body>
+</html>

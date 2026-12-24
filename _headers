@@ -59,6 +59,9 @@
 /pt-br/*
   Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Oo7lJ6B4Mke0w4O3Q4XMMEjZkDUVXhPiYc7oZVq3COY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
 
+/stats/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Oo7lJ6B4Mke0w4O3Q4XMMEjZkDUVXhPiYc7oZVq3COY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://api.playshortfinal.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+
 /tr/*
   Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Oo7lJ6B4Mke0w4O3Q4XMMEjZkDUVXhPiYc7oZVq3COY=' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' https://www.google-analytics.com https://www.googletagmanager.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; frame-src https://www.youtube-nocookie.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
 
